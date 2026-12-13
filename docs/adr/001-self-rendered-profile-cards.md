@@ -19,7 +19,7 @@ from the GitHub GraphQL API on a schedule and commits `assets/generated/market.s
 
 ## Trade-offs
 - No external runtime dependency: images are served from the repo, so they never 503.
-- Zero npm dependencies; Node 20 built-ins only.
+- Zero npm dependencies; Node 22 built-ins only.
 - Content changes need a re-render (`npm run render`); CI does it on push to main.
 - SVGs are shown as `<img>`, so no web fonts or JS: system monospace fonts and CSS
   animations only. Animations use `backwards` fill so the static frame is the final

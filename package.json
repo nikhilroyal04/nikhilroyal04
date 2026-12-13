@@ -3,7 +3,7 @@
   "private": true,
   "type": "module",
   "description": "Self-rendered SVG cards for the GitHub profile README.",
-  "engines": { "node": ">=20" },
+  "engines": { "node": ">=22" },
   "scripts": {
     "render": "node scripts/render-static.mjs",
     "market": "node scripts/render-market.mjs",

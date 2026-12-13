@@ -4,7 +4,7 @@
 //   - "allocation" bar of languages by bytes across owned, non-fork repos
 //   - quote board: repos, stars, followers, contributions this year, current streak
 //
-// Runs daily in .github/workflows/profile-assets.yml. Zero dependencies (Node 20+).
+// Runs daily in .github/workflows/profile-assets.yml. Zero dependencies (Node 22+).
 //   GITHUB_TOKEN  required. The workflow's token sees public data only.
 //   STATS_TOKEN   optional PAT (read:user, repo) to include private contributions/languages.
 //   GH_USER       defaults to nikhilroyal04
