@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="392" viewBox="0 0 600 392" role="img" aria-label="$LDS Licensing Platform: White-label distribution system. Partner panels on custom domains: licences and trials, branded self-hosted builds, wallet and payments, KYC, remote app protection. Built with Node.js, React, Payments, Multi-tenant, KYC." font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace">
+<title>$LDS Licensing Platform: White-label distribution system. Partner panels on custom domains: licences and trials, branded self-hosted builds, wallet and payments, KYC, remote app protection. Built with Node.js, React, Payments, Multi-tenant, KYC.</title>
+<style>.ln{stroke-dasharray:1;animation:draw 2s ease-in-out .4s backwards}@keyframes draw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+.ar{animation:fade 1s ease 1.6s backwards}@keyframes fade{from{opacity:0}}
+.pulse{transform-box:fill-box;transform-origin:center;animation:pulse 1.8s ease-out infinite}@keyframes pulse{0%{transform:scale(1);opacity:.9}100%{transform:scale(3.4);opacity:0}}@media (prefers-reduced-motion: reduce){*{animation:none!important}}</style>
+<defs>
+  <linearGradient id="pbg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0B1324"/><stop offset="1" stop-color="#05080F"/></linearGradient>
+  <linearGradient id="pbd" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FBBF24" stop-opacity=".55"/><stop offset=".45" stop-color="#1C2840"/><stop offset="1" stop-color="#FBBF24" stop-opacity=".45"/></linearGradient>
+  <radialGradient id="pg1"><stop offset="0" stop-color="#FBBF24" stop-opacity=".16"/><stop offset="1" stop-color="#FBBF24" stop-opacity="0"/></radialGradient>
+  <radialGradient id="pg2"><stop offset="0" stop-color="#FBBF24" stop-opacity=".11"/><stop offset="1" stop-color="#FBBF24" stop-opacity="0"/></radialGradient>
+  <pattern id="pgrid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#fff" stroke-opacity=".028"/></pattern>
+  <clipPath id="pclip"><rect x="1" y="1" width="598" height="390" rx="16"/></clipPath>
+  <filter id="pblur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="3"/></filter>
+</defs>
+<g clip-path="url(#pclip)">
+  <rect x="0" y="0" width="600" height="392" fill="url(#pbg)"/>
+  <rect x="0" y="0" width="600" height="392" fill="url(#pgrid)"/>
+  <ellipse cx="72" cy="0" rx="270" ry="352.8" fill="url(#pg1)"/>
+  <ellipse cx="552" cy="392" rx="240" ry="313.6" fill="url(#pg2)"/>
+</g>
+<rect x="0.75" y="0.75" width="598.5" height="390.5" rx="16" fill="none" stroke="url(#pbd)" stroke-width="1.5"/>
+<path d="M6 24V6H24M576 6H594V24M6 368V386H24M576 386H594V368" fill="none" stroke="#FBBF24" stroke-width="5" opacity=".35" filter="url(#pblur)"/>
+<path d="M6 24V6H24M576 6H594V24M6 368V386H24M576 386H594V368" fill="none" stroke="#FBBF24" stroke-width="2"/>
+
+<defs>
+  <linearGradient id="ag" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FBBF24" stop-opacity=".3"/><stop offset="1" stop-color="#FBBF24" stop-opacity="0"/></linearGradient>
+  <filter id="g" x="-30%" y="-60%" width="160%" height="220%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<text x="30" y="50" font-size="16" font-weight="800" letter-spacing="1" fill="#FBBF24">$LDS</text>
+<text x="80.4" y="50" font-size="12" fill="#62728C">· WHITE-LABEL DISTRIBUTION SYSTEM</text>
+<rect x="483.2" y="32" width="86.8" height="26" rx="13" fill="#FBBF24" fill-opacity=".12" stroke="#FBBF24" stroke-opacity=".6"/>
+<text x="526.6" y="49.5" font-size="12" font-weight="800" text-anchor="middle" fill="#FBBF24">● PRIVATE</text>
+<text x="30" y="106" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Inter, Roboto, Arial, sans-serif" font-size="36" font-weight="900" fill="#F1F5F9">Licensing Platform</text>
+<text x="30" y="148" font-size="15" fill="#A5B4CC">Partner panels on custom domains: licences and trials,</text>
+<text x="30" y="172" font-size="15" fill="#A5B4CC">branded self-hosted builds, wallet and payments, KYC,</text>
+<text x="30" y="196" font-size="15" fill="#A5B4CC">remote app protection.</text>
+<path class="ar" d="M30.0 267.2L53.5 272.0L77.0 263.2L100.4 266.5L123.9 265.0L147.4 265.3L170.9 259.9L194.3 252.5L217.8 252.8L241.3 262.4L264.8 251.3L288.3 256.4L311.7 256.4L335.2 242.5L358.7 242.6L382.2 245.8L405.7 240.2L429.1 247.5L452.6 240.1L476.1 235.2L499.6 228.6L523.0 236.9L546.5 226.0L570.0 228.4L570 272L30 272Z" fill="url(#ag)"/>
+<path class="ln" d="M30.0 267.2L53.5 272.0L77.0 263.2L100.4 266.5L123.9 265.0L147.4 265.3L170.9 259.9L194.3 252.5L217.8 252.8L241.3 262.4L264.8 251.3L288.3 256.4L311.7 256.4L335.2 242.5L358.7 242.6L382.2 245.8L405.7 240.2L429.1 247.5L452.6 240.1L476.1 235.2L499.6 228.6L523.0 236.9L546.5 226.0L570.0 228.4" pathLength="1" fill="none" stroke="#FBBF24" stroke-width="2.5" stroke-linejoin="round" filter="url(#g)"/>
+<circle class="pulse" cx="570.0" cy="228.4" r="4" fill="#FBBF24"/>
+<circle cx="570.0" cy="228.4" r="4" fill="#FBBF24"/>
+<rect x="30" y="300" width="72.4" height="26" rx="6" fill="#101A2E" stroke="#1C2840"/><text x="41" y="317.5" font-size="12" fill="#A5B4CC">Node.js</text>
+<rect x="110.4" y="300" width="58" height="26" rx="6" fill="#101A2E" stroke="#1C2840"/><text x="121.4" y="317.5" font-size="12" fill="#A5B4CC">React</text>
+<rect x="176.4" y="300" width="79.6" height="26" rx="6" fill="#101A2E" stroke="#1C2840"/><text x="187.4" y="317.5" font-size="12" fill="#A5B4CC">Payments</text>
+<rect x="264" y="300" width="108.39999999999999" height="26" rx="6" fill="#101A2E" stroke="#1C2840"/><text x="275" y="317.5" font-size="12" fill="#A5B4CC">Multi-tenant</text>
+<rect x="380.4" y="300" width="43.599999999999994" height="26" rx="6" fill="#101A2E" stroke="#1C2840"/><text x="391.4" y="317.5" font-size="12" fill="#A5B4CC">KYC</text>
+</svg>

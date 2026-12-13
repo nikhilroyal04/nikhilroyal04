@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="392" viewBox="0 0 600 392" role="img" aria-label="$STZL startupzila.com: Multi-tenant SaaS for startup ops. AI workflow automation, WhatsApp/SMS/email campaigns, mentorship portals, CMS and tier-based pricing with tenant isolation. Built with Node.js, React, AI workflows, Docker, Cloud." font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace">
+<title>$STZL startupzila.com: Multi-tenant SaaS for startup ops. AI workflow automation, WhatsApp/SMS/email campaigns, mentorship portals, CMS and tier-based pricing with tenant isolation. Built with Node.js, React, AI workflows, Docker, Cloud.</title>
+<style>.ln{stroke-dasharray:1;animation:draw 2s ease-in-out .4s backwards}@keyframes draw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+.ar{animation:fade 1s ease 1.6s backwards}@keyframes fade{from{opacity:0}}
+.pulse{transform-box:fill-box;transform-origin:center;animation:pulse 1.8s ease-out infinite}@keyframes pulse{0%{transform:scale(1);opacity:.9}100%{transform:scale(3.4);opacity:0}}@media (prefers-reduced-motion: reduce){*{animation:none!important}}</style>
+<defs>
+  <linearGradient id="pbg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0B1324"/><stop offset="1" stop-color="#05080F"/></linearGradient>
+  <linearGradient id="pbd" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#A78BFA" stop-opacity=".55"/><stop offset=".45" stop-color="#1C2840"/><stop offset="1" stop-color="#A78BFA" stop-opacity=".45"/></linearGradient>
+  <radialGradient id="pg1"><stop offset="0" stop-color="#A78BFA" stop-opacity=".16"/><stop offset="1" stop-color="#A78BFA" stop-opacity="0"/></radialGradient>
+  <radialGradient id="pg2"><stop offset="0" stop-color="#A78BFA" stop-opacity=".11"/><stop offset="1" stop-color="#A78BFA" stop-opacity="0"/></radialGradient>
+  <pattern id="pgrid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#fff" stroke-opacity=".028"/></pattern>
+  <clipPath id="pclip"><rect x="1" y="1" width="598" height="390" rx="16"/></clipPath>
+  <filter id="pblur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="3"/></filter>
+</defs>
+<g clip-path="url(#pclip)">
+  <rect x="0" y="0" width="600" height="392" fill="url(#pbg)"/>
+  <rect x="0" y="0" width="600" height="392" fill="url(#pgrid)"/>
+  <ellipse cx="72" cy="0" rx="270" ry="352.8" fill="url(#pg1)"/>
+  <ellipse cx="552" cy="392" rx="240" ry="313.6" fill="url(#pg2)"/>
+</g>
+<rect x="0.75" y="0.75" width="598.5" height="390.5" rx="16" fill="none" stroke="url(#pbd)" stroke-width="1.5"/>
+<path d="M6 24V6H24M576 6H594V24M6 368V386H24M576 386H594V368" fill="none" stroke="#A78BFA" stroke-width="5" opacity=".35" filter="url(#pblur)"/>
+<path d="M6 24V6H24M576 6H594V24M6 368V386H24M576 386H594V368" fill="none" stroke="#A78BFA" stroke-width="2"/>
+
+<defs>
+  <linearGradient id="ag" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#A78BFA" stop-opacity=".3"/><stop offset="1" stop-color="#A78BFA" stop-opacity="0"/></linearGradient>
+  <filter id="g" x="-30%" y="-60%" width="160%" height="220%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<text x="30" y="50" font-size="16" font-weight="800" letter-spacing="1" fill="#A78BFA">$STZL</text>
+<text x="90" y="50" font-size="12" fill="#62728C">· MULTI-TENANT SAAS FOR STARTUP OPS</text>
+<rect x="504.8" y="32" width="65.19999999999999" height="26" rx="13" fill="#22C55E" fill-opacity=".12" stroke="#22C55E" stroke-opacity=".6"/>
+<text x="537.4" y="49.5" font-size="12" font-weight="800" text-anchor="middle" fill="#22C55E">● LIVE</text>
+<text x="30" y="106" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Inter, Roboto, Arial, sans-serif" font-size="36" font-weight="900" fill="#F1F5F9">startupzila.com</text>
+<text x="30" y="148" font-size="15" fill="#A5B4CC">AI workflow automation, WhatsApp/SMS/email campaigns,</text>
+<text x="30" y="172" font-size="15" fill="#A5B4CC">mentorship portals, CMS and tier-based pricing with</text>
+<text x="30" y="196" font-size="15" fill="#A5B4CC">tenant isolation.</text>
+<path class="ar" d="M30.0 267.4L53.5 259.1L77.0 272.0L100.4 260.4L123.9 267.0L147.4 260.0L170.9 264.5L194.3 251.7L217.8 254.8L241.3 255.2L264.8 252.0L288.3 247.5L311.7 254.0L335.2 244.5L358.7 240.0L382.2 238.6L405.7 235.4L429.1 244.0L452.6 236.4L476.1 231.9L499.6 239.0L523.0 231.3L546.5 233.5L570.0 226.0L570 272L30 272Z" fill="url(#ag)"/>
+<path class="ln" d="M30.0 267.4L53.5 259.1L77.0 272.0L100.4 260.4L123.9 267.0L147.4 260.0L170.9 264.5L194.3 251.7L217.8 254.8L241.3 255.2L264.8 252.0L288.3 247.5L311.7 254.0L335.2 244.5L358.7 240.0L382.2 238.6L405.7 235.4L429.1 244.0L452.6 236.4L476.1 231.9L499.6 239.0L523.0 231.3L546.5 233.5L570.0 226.0" pathLength="1" fill="none" stroke="#A78BFA" stroke-width="2.5" stroke-linejoin="round" filter="url(#g)"/>
+<circle class="pulse" cx="570.0" cy="226.0" r="4" fill="#A78BFA"/>
+<circle cx="570.0" cy="226.0" r="4" fill="#A78BFA"/>
+<rect x="30" y="300" width="72.4" height="26" rx="6" fill="#101A2E" stroke="#1C2840"/><text x="41" y="317.5" font-size="12" fill="#A5B4CC">Node.js</text>
+<rect x="110.4" y="300" width="58" height="26" rx="6" fill="#101A2E" stroke="#1C2840"/><text x="121.4" y="317.5" font-size="12" fill="#A5B4CC">React</text>
+<rect x="176.4" y="300" width="108.39999999999999" height="26" rx="6" fill="#101A2E" stroke="#1C2840"/><text x="187.4" y="317.5" font-size="12" fill="#A5B4CC">AI workflows</text>
+<rect x="292.8" y="300" width="65.19999999999999" height="26" rx="6" fill="#101A2E" stroke="#1C2840"/><text x="303.8" y="317.5" font-size="12" fill="#A5B4CC">Docker</text>
+<rect x="366" y="300" width="58" height="26" rx="6" fill="#101A2E" stroke="#1C2840"/><text x="377" y="317.5" font-size="12" fill="#A5B4CC">Cloud</text>
+</svg>

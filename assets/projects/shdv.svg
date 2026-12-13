@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="392" viewBox="0 0 600 392" role="img" aria-label="$SHDV shadivenue.com: Multi-role venue booking. Bookings for vendors, hotels and customers with guest management, real-time notifications and dynamic RBAC. Built with Next.js, Node.js, MongoDB, Realtime, RBAC." font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace">
+<title>$SHDV shadivenue.com: Multi-role venue booking. Bookings for vendors, hotels and customers with guest management, real-time notifications and dynamic RBAC. Built with Next.js, Node.js, MongoDB, Realtime, RBAC.</title>
+<style>.ln{stroke-dasharray:1;animation:draw 2s ease-in-out .4s backwards}@keyframes draw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+.ar{animation:fade 1s ease 1.6s backwards}@keyframes fade{from{opacity:0}}
+.pulse{transform-box:fill-box;transform-origin:center;animation:pulse 1.8s ease-out infinite}@keyframes pulse{0%{transform:scale(1);opacity:.9}100%{transform:scale(3.4);opacity:0}}@media (prefers-reduced-motion: reduce){*{animation:none!important}}</style>
+<defs>
+  <linearGradient id="pbg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0B1324"/><stop offset="1" stop-color="#05080F"/></linearGradient>
+  <linearGradient id="pbd" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F472B6" stop-opacity=".55"/><stop offset=".45" stop-color="#1C2840"/><stop offset="1" stop-color="#F472B6" stop-opacity=".45"/></linearGradient>
+  <radialGradient id="pg1"><stop offset="0" stop-color="#F472B6" stop-opacity=".16"/><stop offset="1" stop-color="#F472B6" stop-opacity="0"/></radialGradient>
+  <radialGradient id="pg2"><stop offset="0" stop-color="#F472B6" stop-opacity=".11"/><stop offset="1" stop-color="#F472B6" stop-opacity="0"/></radialGradient>
+  <pattern id="pgrid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#fff" stroke-opacity=".028"/></pattern>
+  <clipPath id="pclip"><rect x="1" y="1" width="598" height="390" rx="16"/></clipPath>
+  <filter id="pblur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="3"/></filter>
+</defs>
+<g clip-path="url(#pclip)">
+  <rect x="0" y="0" width="600" height="392" fill="url(#pbg)"/>
+  <rect x="0" y="0" width="600" height="392" fill="url(#pgrid)"/>
+  <ellipse cx="72" cy="0" rx="270" ry="352.8" fill="url(#pg1)"/>
+  <ellipse cx="552" cy="392" rx="240" ry="313.6" fill="url(#pg2)"/>
+</g>
+<rect x="0.75" y="0.75" width="598.5" height="390.5" rx="16" fill="none" stroke="url(#pbd)" stroke-width="1.5"/>
+<path d="M6 24V6H24M576 6H594V24M6 368V386H24M576 386H594V368" fill="none" stroke="#F472B6" stroke-width="5" opacity=".35" filter="url(#pblur)"/>
+<path d="M6 24V6H24M576 6H594V24M6 368V386H24M576 386H594V368" fill="none" stroke="#F472B6" stroke-width="2"/>
+
+<defs>
+  <linearGradient id="ag" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F472B6" stop-opacity=".3"/><stop offset="1" stop-color="#F472B6" stop-opacity="0"/></linearGradient>
+  <filter id="g" x="-30%" y="-60%" width="160%" height="220%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<text x="30" y="50" font-size="16" font-weight="800" letter-spacing="1" fill="#F472B6">$SHDV</text>
+<text x="90" y="50" font-size="12" fill="#62728C">· MULTI-ROLE VENUE BOOKING</text>
+<rect x="504.8" y="32" width="65.19999999999999" height="26" rx="13" fill="#22C55E" fill-opacity=".12" stroke="#22C55E" stroke-opacity=".6"/>
+<text x="537.4" y="49.5" font-size="12" font-weight="800" text-anchor="middle" fill="#22C55E">● LIVE</text>
+<text x="30" y="106" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Inter, Roboto, Arial, sans-serif" font-size="36" font-weight="900" fill="#F1F5F9">shadivenue.com</text>
+<text x="30" y="148" font-size="15" fill="#A5B4CC">Bookings for vendors, hotels and customers with guest</text>
+<text x="30" y="172" font-size="15" fill="#A5B4CC">management, real-time notifications and dynamic RBAC.</text>
+<path class="ar" d="M30.0 272.0L53.5 270.6L77.0 267.3L100.4 267.4L123.9 261.0L147.4 265.3L170.9 256.9L194.3 262.8L217.8 267.3L241.3 255.0L264.8 251.2L288.3 257.3L311.7 255.1L335.2 243.2L358.7 249.9L382.2 250.8L405.7 247.7L429.1 238.1L452.6 234.1L476.1 239.7L499.6 237.9L523.0 230.8L546.5 233.3L570.0 226.0L570 272L30 272Z" fill="url(#ag)"/>
+<path class="ln" d="M30.0 272.0L53.5 270.6L77.0 267.3L100.4 267.4L123.9 261.0L147.4 265.3L170.9 256.9L194.3 262.8L217.8 267.3L241.3 255.0L264.8 251.2L288.3 257.3L311.7 255.1L335.2 243.2L358.7 249.9L382.2 250.8L405.7 247.7L429.1 238.1L452.6 234.1L476.1 239.7L499.6 237.9L523.0 230.8L546.5 233.3L570.0 226.0" pathLength="1" fill="none" stroke="#F472B6" stroke-width="2.5" stroke-linejoin="round" filter="url(#g)"/>
+<circle class="pulse" cx="570.0" cy="226.0" r="4" fill="#F472B6"/>
+<circle cx="570.0" cy="226.0" r="4" fill="#F472B6"/>
+<rect x="30" y="300" width="72.4" height="26" rx="6" fill="#101A2E" stroke="#1C2840"/><text x="41" y="317.5" font-size="12" fill="#A5B4CC">Next.js</text>
+<rect x="110.4" y="300" width="72.4" height="26" rx="6" fill="#101A2E" stroke="#1C2840"/><text x="121.4" y="317.5" font-size="12" fill="#A5B4CC">Node.js</text>
+<rect x="190.8" y="300" width="72.4" height="26" rx="6" fill="#101A2E" stroke="#1C2840"/><text x="201.8" y="317.5" font-size="12" fill="#A5B4CC">MongoDB</text>
+<rect x="271.20000000000005" y="300" width="79.6" height="26" rx="6" fill="#101A2E" stroke="#1C2840"/><text x="282.20000000000005" y="317.5" font-size="12" fill="#A5B4CC">Realtime</text>
+<rect x="358.80000000000007" y="300" width="50.8" height="26" rx="6" fill="#101A2E" stroke="#1C2840"/><text x="369.80000000000007" y="317.5" font-size="12" fill="#A5B4CC">RBAC</text>
+</svg>

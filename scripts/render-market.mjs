@@ -17,7 +17,7 @@
 import { writeFileSync, readFileSync, mkdirSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { T, esc, svgOpen, windowFrame, textWidth } from './lib/theme.mjs';
+import { T, SANS, esc, svgOpen, hud, glowFilter, textWidth, REDUCED } from './lib/theme.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const OUT = join(ROOT, 'assets/generated/market.svg');
@@ -155,69 +155,75 @@ export function summarize(user, now = new Date()) {
 
 /* ------------------------------------------------------------ rendering */
 
-const fmt = (n) => (n >= 1000 ? `${(n / 1000).toFixed(1)}k` : String(n));
+const fmt = (n) => (n >= 10000 ? `${(n / 1000).toFixed(0)}k` : n >= 1000 ? `${(n / 1000).toFixed(1)}k` : String(n));
 
 export function render(s, now = new Date(), { sample = false } = {}) {
-  const W = 900;
-  const H = 330;
+  const W = 1200;
+  const H = 520;
   const up = s.momentum >= 0;
   const dirColor = up ? T.up : T.down;
-  const momentum = `${up ? '▲ +' : '▼ '}${Math.round(s.momentum)}%`;
+  const momentum = `${up ? '▲+' : '▼'}${Math.round(s.momentum)}%`;
 
-  // --- quote board
+  // --- quote tiles
   const quotes = [
-    ['CONTRIB · 1Y', fmt(s.yearTotal), T.text],
+    ['CONTRIB · 1Y', fmt(s.yearTotal), T.accent],
     ['4W MOMENTUM', momentum, dirColor],
     ['STREAK', `${s.streak}d`, T.amber],
-    ['BEST WEEK', fmt(s.best), T.text],
-    ['REPOS', fmt(s.repos), T.text],
-    ['STARS', fmt(s.stars), T.text],
-    ['FOLLOWERS', fmt(s.followers), T.text],
+    ['BEST WEEK', fmt(s.best), T.violet],
+    ['REPOS', fmt(s.repos), T.accent],
+    ['STARS', fmt(s.stars), T.amber],
+    ['FOLLOWERS', fmt(s.followers), T.up],
   ];
-  const qx = 24;
-  const qw = (W - 48) / quotes.length;
+  const gap = 10;
+  const tw = (W - 60 - gap * (quotes.length - 1)) / quotes.length;
   const board = quotes
-    .map(
-      ([k, v, c], i) => `
-    <g class="q" style="animation-delay:${(0.1 + i * 0.06).toFixed(2)}s">
-      <text x="${qx + i * qw}" y="66" font-size="10" fill="${T.muted}">${k}</text>
-      <text x="${qx + i * qw}" y="88" font-size="19" font-weight="700" fill="${c}">${esc(v)}</text>
-    </g>`,
-    )
+    .map(([k, v, c], i) => {
+      const x = 30 + i * (tw + gap);
+      return `<g class="q" style="animation-delay:${(0.1 + i * 0.07).toFixed(2)}s">
+    <rect x="${x.toFixed(1)}" y="64" width="${tw.toFixed(1)}" height="84" rx="12" fill="${T.panel}" fill-opacity=".8" stroke="${T.border}"/>
+    <rect x="${x.toFixed(1)}" y="64" width="${tw.toFixed(1)}" height="3" rx="1.5" fill="${c}"/>
+    <text x="${(x + 14).toFixed(1)}" y="92" font-size="10" letter-spacing="1" fill="${T.muted}">${k}</text>
+    <text x="${(x + 14).toFixed(1)}" y="130" font-family="${SANS}" font-size="30" font-weight="800" fill="${k === '4W MOMENTUM' ? c : T.text}">${esc(v)}</text>
+  </g>`;
+    })
     .join('');
 
   // --- 52W volume chart
-  const C = { x: 24, y: 136, w: W - 48 - 40, h: 100 };
+  const C = { x: 30, y: 206, w: W - 60 - 50, h: 160 };
   const weeks = s.weeks.slice(-52);
   const max = Math.max(1, ...weeks);
   const bw = C.w / weeks.length;
+  const bx = (i) => C.x + i * bw + bw / 2;
+  const by = (v) => C.y + C.h - (v / max) * C.h;
   const bars = weeks
     .map((v, i) => {
-      const h = v === 0 ? 1.5 : Math.max(3, (v / max) * C.h);
+      const h = v === 0 ? 2 : Math.max(3, (v / max) * C.h);
       const prev = i === 0 ? v : weeks[i - 1];
       const col = v === 0 ? T.border : v >= prev ? T.up : T.down;
-      return `<rect class="b" style="animation-delay:${(0.4 + i * 0.018).toFixed(3)}s" x="${(C.x + i * bw + 1).toFixed(1)}" y="${(C.y + C.h - h).toFixed(1)}" width="${(bw - 2).toFixed(1)}" height="${h.toFixed(1)}" rx="1.5" fill="${col}" opacity="${v === 0 ? 1 : 0.85}"/>`;
+      return `<rect class="b" style="animation-delay:${(0.5 + i * 0.016).toFixed(3)}s" x="${(C.x + i * bw + 2).toFixed(1)}" y="${(C.y + C.h - h).toFixed(1)}" width="${(bw - 4).toFixed(1)}" height="${h.toFixed(1)}" rx="2" fill="${col}" fill-opacity="${v === 0 ? 1 : 0.75}"/>`;
     })
     .join('');
   const ma = weeks.map((_, i) => {
     const win = weeks.slice(Math.max(0, i - 3), i + 1);
     return win.reduce((a, b) => a + b, 0) / win.length;
   });
-  const maPts = ma.map((v, i) => `${(C.x + i * bw + bw / 2).toFixed(1)},${(C.y + C.h - (v / max) * C.h).toFixed(1)}`).join(' ');
-  const grid = [0, 0.5, 1]
+  const maLine = ma.map((v, i) => `${i ? 'L' : 'M'}${bx(i).toFixed(1)} ${by(v).toFixed(1)}`).join('');
+  const maArea = `${maLine}L${bx(ma.length - 1).toFixed(1)} ${C.y + C.h}L${bx(0).toFixed(1)} ${C.y + C.h}Z`;
+  const last = [bx(ma.length - 1), by(ma.at(-1))];
+  const grid = [0, 0.25, 0.5, 0.75, 1]
     .map((f) => {
       const gy = C.y + C.h - f * C.h;
-      return `<line x1="${C.x}" y1="${gy}" x2="${C.x + C.w}" y2="${gy}" stroke="${T.grid}"/><text x="${C.x + C.w + 8}" y="${gy + 4}" font-size="10" fill="${T.muted}">${Math.round(max * f)}</text>`;
+      return `<line x1="${C.x}" y1="${gy}" x2="${C.x + C.w}" y2="${gy}" stroke="${T.grid}" stroke-dasharray="2 4"/><text x="${C.x + C.w + 12}" y="${gy + 4}" font-size="11" fill="${T.muted}">${Math.round(max * f)}</text>`;
     })
     .join('');
 
   // --- language allocation
-  const A = { x: 24, y: 272, w: W - 48, h: 10 };
+  const A = { x: 30, y: 430, w: W - 60, h: 14 };
   let ax = A.x;
   const seg = s.langs
     .map((l) => {
       const w = (l.pct / 100) * A.w;
-      const r = `<rect x="${ax.toFixed(1)}" y="${A.y}" width="${Math.max(0, w - 2).toFixed(1)}" height="${A.h}" fill="${l.color}"/>`;
+      const r = `<rect x="${ax.toFixed(1)}" y="${A.y}" width="${Math.max(0, w - 3).toFixed(1)}" height="${A.h}" fill="${l.color}"/>`;
       ax += w;
       return r;
     })
@@ -226,30 +232,41 @@ export function render(s, now = new Date(), { sample = false } = {}) {
   const legend = s.langs
     .map((l) => {
       const label = `${l.name} ${l.pct.toFixed(1)}%`;
-      const g = `<circle cx="${lx + 4}" cy="${A.y + 30}" r="4" fill="${l.color}"/><text x="${lx + 13}" y="${A.y + 34}" font-size="11" fill="${T.dim}">${esc(label)}</text>`;
-      lx += textWidth(label, 11) + 34;
+      const g = `<circle cx="${lx + 5}" cy="${A.y + 40}" r="5" fill="${l.color}"/><text x="${lx + 16}" y="${A.y + 44.5}" font-size="13" fill="${T.dim}">${esc(label)}</text>`;
+      lx += textWidth(label, 13) + 40;
       return g;
     })
     .join('');
 
   const stamp = now.toISOString().slice(0, 16).replace('T', ' ');
-  return `${svgOpen(W, H, `GitHub activity for ${USER}: ${s.yearTotal} contributions in the last year, ${s.streak}-day streak, ${s.repos} repositories`)}
-  <style>.q{animation:in .5s ease-out backwards}.b{transform-box:fill-box;transform-origin:bottom;animation:grow .5s ease-out backwards}.ma{stroke-dasharray:1;animation:draw 1.8s ease-in-out 1.2s backwards}
-  @keyframes in{from{opacity:0;transform:translateY(6px)}}@keyframes grow{from{transform:scaleY(0)}}@keyframes draw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
-  .live{animation:blink 1.4s step-end infinite}@keyframes blink{50%{opacity:0}}
-  @media (prefers-reduced-motion: reduce){*{animation:none!important}}</style>
-  ${windowFrame({ width: W, height: H, title: `market data · github.com/${USER}` })}
-  ${board}
-  <line x1="24" y1="104" x2="${W - 24}" y2="104" stroke="${T.border}"/>
-  <text x="24" y="122" font-size="11" fill="${T.dim}"><tspan font-weight="700" fill="${T.text}">52W VOLUME</tspan> · contributions / week · <tspan fill="${T.accent}">━ MA(4)</tspan></text>
-  <text x="${W - 24}" y="122" font-size="10" text-anchor="end" fill="${T.muted}">${sample ? `<tspan fill="${T.amber}">● sample data · first sync pending</tspan>` : `<tspan class="live" fill="${T.up}">●</tspan> auto-updated ${stamp} UTC`}</text>
-  ${grid}
-  ${bars}
-  <polyline class="ma" points="${maPts}" pathLength="1" fill="none" stroke="${T.accent}" stroke-width="1.8" stroke-linejoin="round"/>
-  <text x="24" y="262" font-size="11" fill="${T.dim}"><tspan font-weight="700" fill="${T.text}">ALLOCATION</tspan> · languages by bytes across my repositories</text>
-  <clipPath id="alloc"><rect x="${A.x}" y="${A.y}" width="${A.w}" height="${A.h}" rx="5"/></clipPath>
-  <g clip-path="url(#alloc)">${seg}</g>
-  ${legend}
+  const status = sample
+    ? `<tspan fill="${T.amber}">● SAMPLE DATA · FIRST SYNC PENDING</tspan>`
+    : `<tspan class="live" fill="${T.up}">●</tspan> AUTO-UPDATED ${stamp} UTC`;
+  return `${svgOpen(W, H, `GitHub activity for ${USER}: ${s.yearTotal} contributions in the last year, ${s.streak}-day streak, ${s.repos} repositories, ${s.stars} stars, ${s.followers} followers`)}
+<style>.q{animation:in .6s cubic-bezier(.2,.8,.2,1) backwards}.b{transform-box:fill-box;transform-origin:bottom;animation:grow .6s cubic-bezier(.2,.8,.2,1) backwards}
+.ma{stroke-dasharray:1;animation:draw 2s ease-in-out 1.4s backwards}.ar{animation:fade 1s ease 2.6s backwards}
+@keyframes in{from{opacity:0;transform:translateY(8px)}}@keyframes grow{from{transform:scaleY(0)}}@keyframes draw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}@keyframes fade{from{opacity:0}}
+.live{animation:blink 1.4s step-end infinite}@keyframes blink{50%{opacity:0}}
+.pulse{transform-box:fill-box;transform-origin:center;animation:pulse 1.8s ease-out infinite}@keyframes pulse{0%{transform:scale(1);opacity:.9}100%{transform:scale(3.4);opacity:0}}
+${REDUCED}</style>
+${hud({ w: W, h: H, label: `MARKET DATA · GITHUB.COM/${USER.toUpperCase()}`, id: 'm' })}
+<defs>
+  <linearGradient id="maA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${T.accent}" stop-opacity=".25"/><stop offset="1" stop-color="${T.accent}" stop-opacity="0"/></linearGradient>
+  <clipPath id="alloc"><rect x="${A.x}" y="${A.y}" width="${A.w}" height="${A.h}" rx="7"/></clipPath>
+  ${glowFilter('g', 3)}
+</defs>
+<text x="${W - 30}" y="44" font-size="11" letter-spacing="1" text-anchor="end" fill="${T.muted}">${status}</text>
+${board}
+<text x="30" y="188" font-size="12" fill="${T.dim}"><tspan font-weight="800" letter-spacing="1" fill="${T.text}">52W VOLUME</tspan>  · contributions per week · <tspan fill="${T.accent}">━ MA(4)</tspan> · <tspan fill="${T.up}">■</tspan> up week <tspan fill="${T.down}">■</tspan> down week</text>
+${grid}
+${bars}
+<path class="ar" d="${maArea}" fill="url(#maA)"/>
+<path class="ma" d="${maLine}" pathLength="1" fill="none" stroke="${T.accent}" stroke-width="2.5" stroke-linejoin="round" filter="url(#g)"/>
+<circle class="pulse" cx="${last[0].toFixed(1)}" cy="${last[1].toFixed(1)}" r="4" fill="${T.accent}"/>
+<circle cx="${last[0].toFixed(1)}" cy="${last[1].toFixed(1)}" r="4" fill="${T.accent}"/>
+<text x="30" y="414" font-size="12" fill="${T.dim}"><tspan font-weight="800" letter-spacing="1" fill="${T.text}">ALLOCATION</tspan>  · languages by bytes across my repositories</text>
+<g clip-path="url(#alloc)">${seg}</g>
+${legend}
 </svg>
 `;
 }

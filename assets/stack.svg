@@ -1,0 +1,179 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="474" viewBox="0 0 1200 474" role="img" aria-label="Stack heatmap. FRONTEND: React, Next.js, TypeScript, Redux, Tailwind, JavaScript, HTML/CSS. BACKEND: Node.js, Express, Socket.io, REST APIs, Webhooks, Firebase, RBAC/Auth. DATA &amp; STREAMS: MongoDB, Kafka, Redis, MySQL, QuestDB, Caching, Indexing. DEVOPS &amp; CLOUD: Docker, AWS, Nginx, CI/CD, Linux, Rollbacks, Monitoring." font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace">
+<title>Stack heatmap. FRONTEND: React, Next.js, TypeScript, Redux, Tailwind, JavaScript, HTML/CSS. BACKEND: Node.js, Express, Socket.io, REST APIs, Webhooks, Firebase, RBAC/Auth. DATA &amp; STREAMS: MongoDB, Kafka, Redis, MySQL, QuestDB, Caching, Indexing. DEVOPS &amp; CLOUD: Docker, AWS, Nginx, CI/CD, Linux, Rollbacks, Monitoring.</title>
+<style>.t{animation:pop .5s cubic-bezier(.2,.8,.2,1) backwards}@keyframes pop{from{opacity:0;transform:translateY(10px)}}.sh{animation:shine 5s ease-in-out 2s infinite}@keyframes shine{0%{transform:translateX(-300px)}60%,100%{transform:translateX(1500px)}}@media (prefers-reduced-motion: reduce){*{animation:none!important}}</style>
+<defs>
+  <linearGradient id="sbg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0B1324"/><stop offset="1" stop-color="#05080F"/></linearGradient>
+  <linearGradient id="sbd" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#38BDF8" stop-opacity=".55"/><stop offset=".45" stop-color="#1C2840"/><stop offset="1" stop-color="#22C55E" stop-opacity=".45"/></linearGradient>
+  <radialGradient id="sg1"><stop offset="0" stop-color="#38BDF8" stop-opacity=".16"/><stop offset="1" stop-color="#38BDF8" stop-opacity="0"/></radialGradient>
+  <radialGradient id="sg2"><stop offset="0" stop-color="#22C55E" stop-opacity=".11"/><stop offset="1" stop-color="#22C55E" stop-opacity="0"/></radialGradient>
+  <pattern id="sgrid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#fff" stroke-opacity=".028"/></pattern>
+  <clipPath id="sclip"><rect x="1" y="1" width="1198" height="472" rx="16"/></clipPath>
+  <filter id="sblur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="3"/></filter>
+</defs>
+<g clip-path="url(#sclip)">
+  <rect x="0" y="0" width="1200" height="474" fill="url(#sbg)"/>
+  <rect x="0" y="0" width="1200" height="474" fill="url(#sgrid)"/>
+  <ellipse cx="144" cy="0" rx="540" ry="426.6" fill="url(#sg1)"/>
+  <ellipse cx="1104" cy="474" rx="480" ry="379.20000000000005" fill="url(#sg2)"/>
+</g>
+<rect x="0.75" y="0.75" width="1198.5" height="472.5" rx="16" fill="none" stroke="url(#sbd)" stroke-width="1.5"/>
+<path d="M6 24V6H24M1176 6H1194V24M6 450V468H24M1176 468H1194V450" fill="none" stroke="#38BDF8" stroke-width="5" opacity=".35" filter="url(#sblur)"/>
+<path d="M6 24V6H24M1176 6H1194V24M6 450V468H24M1176 468H1194V450" fill="none" stroke="#38BDF8" stroke-width="2"/>
+<rect x="28" y="-0.5" width="241.79999999999998" height="22" rx="0" fill="#38BDF8" fill-opacity=".1"/>
+  <rect x="28" y="-0.5" width="241.79999999999998" height="2" fill="#38BDF8"/>
+  <text x="40" y="15" font-size="11" font-weight="700" letter-spacing="1" fill="#38BDF8">SECTOR HEATMAP · PRODUCTION STACK</text>
+<defs>
+  <linearGradient id="shG" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".07"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+  <clipPath id="shC"><rect x="1" y="1" width="1198" height="472" rx="16"/></clipPath>
+</defs>
+<text x="1170" y="44" font-size="11" text-anchor="end" fill="#62728C">tiles = tools I run in production, grouped by sector</text>
+<text x="24" y="80" font-size="12" font-weight="800" letter-spacing="1.5" fill="#38BDF8">FRONTEND</text>
+<rect x="24" y="88" width="280.5" height="2" fill="#38BDF8" opacity=".5"/>
+<g class="t" style="animation-delay:0.150s">
+  <rect x="24" y="98" width="280.5" height="108" rx="10" fill="#38BDF8" fill-opacity="0.42" stroke="#38BDF8" stroke-opacity="0.8"/>
+  <text x="38" y="148" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Inter, Roboto, Arial, sans-serif" font-size="26" font-weight="800" fill="#F1F5F9">React</text>
+  <text x="38" y="176" font-size="11" letter-spacing="1" fill="#F1F5F9" opacity=".7">SECTOR LEADER</text>
+</g>
+<g class="t" style="animation-delay:0.185s">
+  <rect x="24" y="216" width="135.25" height="70" rx="10" fill="#38BDF8" fill-opacity="0.26" stroke="#38BDF8" stroke-opacity="0.3"/>
+  <text x="38" y="246" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Inter, Roboto, Arial, sans-serif" font-size="15" font-weight="800" fill="#F1F5F9">Next.js</text>
+  <rect x="38" y="266" width="22" height="3" rx="1.5" fill="#38BDF8" opacity=".8"/>
+</g>
+<g class="t" style="animation-delay:0.220s">
+  <rect x="169.25" y="216" width="135.25" height="70" rx="10" fill="#38BDF8" fill-opacity="0.27" stroke="#38BDF8" stroke-opacity="0.3"/>
+  <text x="183.25" y="246" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Inter, Roboto, Arial, sans-serif" font-size="15" font-weight="800" fill="#F1F5F9">TypeScript</text>
+  <rect x="183.25" y="266" width="22" height="3" rx="1.5" fill="#38BDF8" opacity=".8"/>
+</g>
+<g class="t" style="animation-delay:0.255s">
+  <rect x="24" y="296" width="135.25" height="70" rx="10" fill="#38BDF8" fill-opacity="0.16" stroke="#38BDF8" stroke-opacity="0.3"/>
+  <text x="38" y="326" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Inter, Roboto, Arial, sans-serif" font-size="15" font-weight="800" fill="#F1F5F9">Redux</text>
+  <rect x="38" y="346" width="22" height="3" rx="1.5" fill="#38BDF8" opacity=".8"/>
+</g>
+<g class="t" style="animation-delay:0.290s">
+  <rect x="169.25" y="296" width="135.25" height="70" rx="10" fill="#38BDF8" fill-opacity="0.24" stroke="#38BDF8" stroke-opacity="0.3"/>
+  <text x="183.25" y="326" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Inter, Roboto, Arial, sans-serif" font-size="15" font-weight="800" fill="#F1F5F9">Tailwind</text>
+  <rect x="183.25" y="346" width="22" height="3" rx="1.5" fill="#38BDF8" opacity=".8"/>
+</g>
+<g class="t" style="animation-delay:0.325s">
+  <rect x="24" y="376" width="135.25" height="70" rx="10" fill="#38BDF8" fill-opacity="0.14" stroke="#38BDF8" stroke-opacity="0.3"/>
+  <text x="38" y="406" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Inter, Roboto, Arial, sans-serif" font-size="15" font-weight="800" fill="#F1F5F9">JavaScript</text>
+  <rect x="38" y="426" width="22" height="3" rx="1.5" fill="#38BDF8" opacity=".8"/>
+</g>
+<g class="t" style="animation-delay:0.360s">
+  <rect x="169.25" y="376" width="135.25" height="70" rx="10" fill="#38BDF8" fill-opacity="0.24" stroke="#38BDF8" stroke-opacity="0.3"/>
+  <text x="183.25" y="406" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Inter, Roboto, Arial, sans-serif" font-size="15" font-weight="800" fill="#F1F5F9">HTML/CSS</text>
+  <rect x="183.25" y="426" width="22" height="3" rx="1.5" fill="#38BDF8" opacity=".8"/>
+</g>
+<text x="314.5" y="80" font-size="12" font-weight="800" letter-spacing="1.5" fill="#22C55E">BACKEND</text>
+<rect x="314.5" y="88" width="280.5" height="2" fill="#22C55E" opacity=".5"/>
+<g class="t" style="animation-delay:0.395s">
+  <rect x="314.5" y="98" width="280.5" height="108" rx="10" fill="#22C55E" fill-opacity="0.42" stroke="#22C55E" stroke-opacity="0.8"/>
+  <text x="328.5" y="148" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Inter, Roboto, Arial, sans-serif" font-size="26" font-weight="800" fill="#F1F5F9">Node.js</text>
+  <text x="328.5" y="176" font-size="11" letter-spacing="1" fill="#F1F5F9" opacity=".7">SECTOR LEADER</text>
+</g>
+<g class="t" style="animation-delay:0.430s">
+  <rect x="314.5" y="216" width="135.25" height="70" rx="10" fill="#22C55E" fill-opacity="0.26" stroke="#22C55E" stroke-opacity="0.3"/>
+  <text x="328.5" y="246" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Inter, Roboto, Arial, sans-serif" font-size="15" font-weight="800" fill="#F1F5F9">Express</text>
+  <rect x="328.5" y="266" width="22" height="3" rx="1.5" fill="#22C55E" opacity=".8"/>
+</g>
+<g class="t" style="animation-delay:0.465s">
+  <rect x="459.75" y="216" width="135.25" height="70" rx="10" fill="#22C55E" fill-opacity="0.21" stroke="#22C55E" stroke-opacity="0.3"/>
+  <text x="473.75" y="246" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Inter, Roboto, Arial, sans-serif" font-size="15" font-weight="800" fill="#F1F5F9">Socket.io</text>
+  <rect x="473.75" y="266" width="22" height="3" rx="1.5" fill="#22C55E" opacity=".8"/>
+</g>
+<g class="t" style="animation-delay:0.500s">
+  <rect x="314.5" y="296" width="135.25" height="70" rx="10" fill="#22C55E" fill-opacity="0.30" stroke="#22C55E" stroke-opacity="0.3"/>
+  <text x="328.5" y="326" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Inter, Roboto, Arial, sans-serif" font-size="15" font-weight="800" fill="#F1F5F9">REST APIs</text>
+  <rect x="328.5" y="346" width="22" height="3" rx="1.5" fill="#22C55E" opacity=".8"/>
+</g>
+<g class="t" style="animation-delay:0.535s">
+  <rect x="459.75" y="296" width="135.25" height="70" rx="10" fill="#22C55E" fill-opacity="0.17" stroke="#22C55E" stroke-opacity="0.3"/>
+  <text x="473.75" y="326" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Inter, Roboto, Arial, sans-serif" font-size="15" font-weight="800" fill="#F1F5F9">Webhooks</text>
+  <rect x="473.75" y="346" width="22" height="3" rx="1.5" fill="#22C55E" opacity=".8"/>
+</g>
+<g class="t" style="animation-delay:0.570s">
+  <rect x="314.5" y="376" width="135.25" height="70" rx="10" fill="#22C55E" fill-opacity="0.28" stroke="#22C55E" stroke-opacity="0.3"/>
+  <text x="328.5" y="406" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Inter, Roboto, Arial, sans-serif" font-size="15" font-weight="800" fill="#F1F5F9">Firebase</text>
+  <rect x="328.5" y="426" width="22" height="3" rx="1.5" fill="#22C55E" opacity=".8"/>
+</g>
+<g class="t" style="animation-delay:0.605s">
+  <rect x="459.75" y="376" width="135.25" height="70" rx="10" fill="#22C55E" fill-opacity="0.27" stroke="#22C55E" stroke-opacity="0.3"/>
+  <text x="473.75" y="406" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Inter, Roboto, Arial, sans-serif" font-size="15" font-weight="800" fill="#F1F5F9">RBAC/Auth</text>
+  <rect x="473.75" y="426" width="22" height="3" rx="1.5" fill="#22C55E" opacity=".8"/>
+</g>
+<text x="605" y="80" font-size="12" font-weight="800" letter-spacing="1.5" fill="#FBBF24">DATA &amp; STREAMS</text>
+<rect x="605" y="88" width="280.5" height="2" fill="#FBBF24" opacity=".5"/>
+<g class="t" style="animation-delay:0.640s">
+  <rect x="605" y="98" width="280.5" height="108" rx="10" fill="#FBBF24" fill-opacity="0.42" stroke="#FBBF24" stroke-opacity="0.8"/>
+  <text x="619" y="148" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Inter, Roboto, Arial, sans-serif" font-size="26" font-weight="800" fill="#F1F5F9">MongoDB</text>
+  <text x="619" y="176" font-size="11" letter-spacing="1" fill="#F1F5F9" opacity=".7">SECTOR LEADER</text>
+</g>
+<g class="t" style="animation-delay:0.675s">
+  <rect x="605" y="216" width="135.25" height="70" rx="10" fill="#FBBF24" fill-opacity="0.25" stroke="#FBBF24" stroke-opacity="0.3"/>
+  <text x="619" y="246" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Inter, Roboto, Arial, sans-serif" font-size="15" font-weight="800" fill="#F1F5F9">Kafka</text>
+  <rect x="619" y="266" width="22" height="3" rx="1.5" fill="#FBBF24" opacity=".8"/>
+</g>
+<g class="t" style="animation-delay:0.710s">
+  <rect x="750.25" y="216" width="135.25" height="70" rx="10" fill="#FBBF24" fill-opacity="0.12" stroke="#FBBF24" stroke-opacity="0.3"/>
+  <text x="764.25" y="246" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Inter, Roboto, Arial, sans-serif" font-size="15" font-weight="800" fill="#F1F5F9">Redis</text>
+  <rect x="764.25" y="266" width="22" height="3" rx="1.5" fill="#FBBF24" opacity=".8"/>
+</g>
+<g class="t" style="animation-delay:0.745s">
+  <rect x="605" y="296" width="135.25" height="70" rx="10" fill="#FBBF24" fill-opacity="0.21" stroke="#FBBF24" stroke-opacity="0.3"/>
+  <text x="619" y="326" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Inter, Roboto, Arial, sans-serif" font-size="15" font-weight="800" fill="#F1F5F9">MySQL</text>
+  <rect x="619" y="346" width="22" height="3" rx="1.5" fill="#FBBF24" opacity=".8"/>
+</g>
+<g class="t" style="animation-delay:0.780s">
+  <rect x="750.25" y="296" width="135.25" height="70" rx="10" fill="#FBBF24" fill-opacity="0.18" stroke="#FBBF24" stroke-opacity="0.3"/>
+  <text x="764.25" y="326" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Inter, Roboto, Arial, sans-serif" font-size="15" font-weight="800" fill="#F1F5F9">QuestDB</text>
+  <rect x="764.25" y="346" width="22" height="3" rx="1.5" fill="#FBBF24" opacity=".8"/>
+</g>
+<g class="t" style="animation-delay:0.815s">
+  <rect x="605" y="376" width="135.25" height="70" rx="10" fill="#FBBF24" fill-opacity="0.30" stroke="#FBBF24" stroke-opacity="0.3"/>
+  <text x="619" y="406" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Inter, Roboto, Arial, sans-serif" font-size="15" font-weight="800" fill="#F1F5F9">Caching</text>
+  <rect x="619" y="426" width="22" height="3" rx="1.5" fill="#FBBF24" opacity=".8"/>
+</g>
+<g class="t" style="animation-delay:0.850s">
+  <rect x="750.25" y="376" width="135.25" height="70" rx="10" fill="#FBBF24" fill-opacity="0.18" stroke="#FBBF24" stroke-opacity="0.3"/>
+  <text x="764.25" y="406" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Inter, Roboto, Arial, sans-serif" font-size="15" font-weight="800" fill="#F1F5F9">Indexing</text>
+  <rect x="764.25" y="426" width="22" height="3" rx="1.5" fill="#FBBF24" opacity=".8"/>
+</g>
+<text x="895.5" y="80" font-size="12" font-weight="800" letter-spacing="1.5" fill="#A78BFA">DEVOPS &amp; CLOUD</text>
+<rect x="895.5" y="88" width="280.5" height="2" fill="#A78BFA" opacity=".5"/>
+<g class="t" style="animation-delay:0.885s">
+  <rect x="895.5" y="98" width="280.5" height="108" rx="10" fill="#A78BFA" fill-opacity="0.42" stroke="#A78BFA" stroke-opacity="0.8"/>
+  <text x="909.5" y="148" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Inter, Roboto, Arial, sans-serif" font-size="26" font-weight="800" fill="#F1F5F9">Docker</text>
+  <text x="909.5" y="176" font-size="11" letter-spacing="1" fill="#F1F5F9" opacity=".7">SECTOR LEADER</text>
+</g>
+<g class="t" style="animation-delay:0.920s">
+  <rect x="895.5" y="216" width="135.25" height="70" rx="10" fill="#A78BFA" fill-opacity="0.27" stroke="#A78BFA" stroke-opacity="0.3"/>
+  <text x="909.5" y="246" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Inter, Roboto, Arial, sans-serif" font-size="15" font-weight="800" fill="#F1F5F9">AWS</text>
+  <rect x="909.5" y="266" width="22" height="3" rx="1.5" fill="#A78BFA" opacity=".8"/>
+</g>
+<g class="t" style="animation-delay:0.955s">
+  <rect x="1040.75" y="216" width="135.25" height="70" rx="10" fill="#A78BFA" fill-opacity="0.26" stroke="#A78BFA" stroke-opacity="0.3"/>
+  <text x="1054.75" y="246" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Inter, Roboto, Arial, sans-serif" font-size="15" font-weight="800" fill="#F1F5F9">Nginx</text>
+  <rect x="1054.75" y="266" width="22" height="3" rx="1.5" fill="#A78BFA" opacity=".8"/>
+</g>
+<g class="t" style="animation-delay:0.990s">
+  <rect x="895.5" y="296" width="135.25" height="70" rx="10" fill="#A78BFA" fill-opacity="0.17" stroke="#A78BFA" stroke-opacity="0.3"/>
+  <text x="909.5" y="326" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Inter, Roboto, Arial, sans-serif" font-size="15" font-weight="800" fill="#F1F5F9">CI/CD</text>
+  <rect x="909.5" y="346" width="22" height="3" rx="1.5" fill="#A78BFA" opacity=".8"/>
+</g>
+<g class="t" style="animation-delay:1.025s">
+  <rect x="1040.75" y="296" width="135.25" height="70" rx="10" fill="#A78BFA" fill-opacity="0.12" stroke="#A78BFA" stroke-opacity="0.3"/>
+  <text x="1054.75" y="326" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Inter, Roboto, Arial, sans-serif" font-size="15" font-weight="800" fill="#F1F5F9">Linux</text>
+  <rect x="1054.75" y="346" width="22" height="3" rx="1.5" fill="#A78BFA" opacity=".8"/>
+</g>
+<g class="t" style="animation-delay:1.060s">
+  <rect x="895.5" y="376" width="135.25" height="70" rx="10" fill="#A78BFA" fill-opacity="0.28" stroke="#A78BFA" stroke-opacity="0.3"/>
+  <text x="909.5" y="406" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Inter, Roboto, Arial, sans-serif" font-size="15" font-weight="800" fill="#F1F5F9">Rollbacks</text>
+  <rect x="909.5" y="426" width="22" height="3" rx="1.5" fill="#A78BFA" opacity=".8"/>
+</g>
+<g class="t" style="animation-delay:1.095s">
+  <rect x="1040.75" y="376" width="135.25" height="70" rx="10" fill="#A78BFA" fill-opacity="0.16" stroke="#A78BFA" stroke-opacity="0.3"/>
+  <text x="1054.75" y="406" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Inter, Roboto, Arial, sans-serif" font-size="15" font-weight="800" fill="#F1F5F9">Monitoring</text>
+  <rect x="1054.75" y="426" width="22" height="3" rx="1.5" fill="#A78BFA" opacity=".8"/>
+</g>
+<g clip-path="url(#shC)"><rect class="sh" x="-200" y="0" width="200" height="474" fill="url(#shG)" transform="skewX(-20)"/></g>
+</svg>
