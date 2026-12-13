@@ -1,87 +1,81 @@
-<div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0B1220,50:111827,100:0B1220&height=220&section=header&text=NIKHIL%20CHAUDHARY&fontSize=46&fontColor=F8FAFC&fontAlignY=42&desc=FULL-STACK%20%E2%80%A2%20MICROSERVICES%20%E2%80%A2%20DEVOPS&descAlignY=62&descSize=15&fontAlign=50&descAlign=50&stroke=38BDF8&strokeWidth=1" alt="Nikhil Chaudhary" />
-</div>
+<a href="https://nikhil-portfolio-04.vercel.app/">
+  <img src="./assets/hero.svg" width="100%" alt="Terminal session: whoami returns Nikhil Chaudhary, full-stack engineer. Focus: multi-tenant SaaS, licensing and payments, live trading. 2.5+ years in production, 1K+ users, 99.9% SLA, Noida, India. Beside it, a candlestick chart of Lighthouse score rising from 64 to 92." />
+</a>
 
-<br />
-
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&weight=500&size=22&duration=3000&pause=1200&color=38BDF8&center=true&vCenter=true&width=720&lines=Shipping+scalable+MERN+products;Designing+event-driven+microservices;Automating+delivery+with+CI%2FCD+%26+Docker" alt="Roles" />
-</div>
+<img src="./assets/ticker.svg" width="100%" alt="Impact tape: Lighthouse 64 to 92, API latency down 40%, backend throughput up 30%, deploy time down 70%, production bugs down 25%, database performance up 35%, sprint success 75 to 95%, 99.9% uptime." />
 
 <p align="center">
-  <a href="mailto:nikhil@startupzila.com"><img src="https://img.shields.io/badge/nikhil%40startupzila.com-0B1220?style=for-the-badge&logo=gmail&logoColor=38BDF8" alt="Email" /></a>
-  <a href="https://www.linkedin.com/in/nikhilroyal04"><img src="https://img.shields.io/badge/LinkedIn-0B1220?style=for-the-badge&logo=linkedin&logoColor=38BDF8" alt="LinkedIn" /></a>
-  <a href="https://github.com/nikhilroyal04"><img src="https://img.shields.io/badge/GitHub-0B1220?style=for-the-badge&logo=github&logoColor=38BDF8" alt="GitHub" /></a>
-  <img src="https://komarev.com/ghpvc/?username=nikhilroyal04&label=Views&color=38bdf8&style=for-the-badge" alt="Views" />
+  <a href="https://nikhil-portfolio-04.vercel.app/"><img src="https://img.shields.io/badge/portfolio-open_%E2%86%92-0A0E14?style=for-the-badge&labelColor=0F1520&color=38BDF8" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/nikhilroyal04"><img src="https://img.shields.io/badge/linkedin-connect-0A0E14?style=for-the-badge&logo=linkedin&logoColor=38BDF8&labelColor=0F1520&color=0A0E14" alt="LinkedIn" /></a>
+  <a href="mailto:nikhil@startupzila.com"><img src="https://img.shields.io/badge/mail-nikhil@startupzila.com-0A0E14?style=for-the-badge&logo=minutemailer&logoColor=38BDF8&labelColor=0F1520&color=0A0E14" alt="Email" /></a>
 </p>
 
----
+### `~/about`
 
-## // profile
+I build the systems behind the screen: **multi-tenant SaaS**, **white-label licensing and payment platforms**, and, these days, **live trading and algorithmic execution** at Tech Culture. I like problems where correctness, latency and uptime are the product, and I own them from schema to `nginx.conf`.
 
-```js
-const nikhil = {
-  role: "Full-Stack Engineer",
-  stack: ["MERN", "TypeScript", "Microservices", "Kafka"],
-  ops: ["Docker", "Nginx", "GitHub Actions", "AWS", "Vercel"],
-  builds: ["SaaS", "CRM", "Real-time apps", "Enterprise systems"],
-  email: "nikhil@startupzila.com",
-};
+<table>
+  <tr>
+    <td width="33%" valign="top"><sub>▸ <b>NOW SHIPPING</b></sub><br />Order execution, backtesting and real-time market data for live trading desks</td>
+    <td width="33%" valign="top"><sub>▸ <b>OBSESSED WITH</b></sub><br />Tenant isolation, idempotent jobs, p99 latency and one-step rollbacks</td>
+    <td width="33%" valign="top"><sub>▸ <b>LEVELLING UP</b></sub><br />QuestDB and time-series at scale, Kubernetes, Terraform</td>
+  </tr>
+</table>
+
+### `~/positions` <sub><sup>open positions = live products</sup></sub>
+
+| Ticker | Product | What it does | Built with |
+| :-- | :-- | :-- | :-- |
+| **`$AVLS`** | [**locationtrack.in**](https://locationtrack.in) | Real-time GPS fleet tracking: trips and routes, geo-fencing, role-based admin, fleet analytics | Next.js · Node.js · Kafka · WebSockets · Redis · MongoDB · Docker |
+| **`$LDS`** | **Licensing Distribution System** | White-label partner panels on custom domains: licences and trials, branded self-hosted builds, wallet and payments, partner hierarchy, KYC, remote app protection | Node.js · React · payments · multi-tenant |
+| **`$STZL`** | [**startupzila.com**](https://startupzila.com) | Multi-tenant SaaS for startup ops: AI workflow automation, WhatsApp/SMS/email campaigns, mentorship portals, CMS, tiered pricing | Node.js · React · Docker · cloud, tenant isolation |
+| **`$SHDV`** | [**shadivenue.com**](https://shadivenue.com) | Multi-role venue booking for vendors, hotels and customers: guest management, real-time notifications, dynamic RBAC | Next.js · Node.js · MongoDB |
+
+### `~/architecture` <sub><sup>the shape of a real-time system I build</sup></sub>
+
+```mermaid
+%%{init: {'theme':'base','themeVariables':{'fontFamily':'ui-monospace, monospace','fontSize':'13px','lineColor':'#5B6B82','primaryColor':'#0F1520','primaryTextColor':'#E2E8F0','primaryBorderColor':'#1E293B'}}}%%
+flowchart LR
+  dev["📡 devices / market feeds"] -->|ingest| api["Node.js ingest<br/>validate · dedupe"]
+  api -->|produce| k[["Kafka<br/>partitioned topics"]]
+  k --> eng["stream workers<br/>geo-fence · signals · trips"]
+  eng -->|hot state| r[("Redis<br/>cache · pub/sub")]
+  eng -->|history| db[("MongoDB / QuestDB")]
+  r -->|fan-out| ws["WebSocket gateway"]
+  ws --> ui["Next.js dashboards<br/>per-tenant, RBAC"]
+  classDef hot fill:#0F1520,stroke:#22C55E,color:#E2E8F0
+  classDef bus fill:#0F1520,stroke:#FBBF24,color:#E2E8F0
+  classDef edge fill:#0F1520,stroke:#38BDF8,color:#E2E8F0
+  class k bus
+  class r,eng hot
+  class dev,api,ws,ui,db edge
 ```
 
-I design modular backends, ship through CI/CD, and care about clean architecture that holds up in production.
+### `~/career`
 
----
+<img src="./assets/timeline.svg" width="100%" alt="Career as git log. HEAD: Full Stack Developer at Tech Culture, Feb 2026 to now, live trading and algo systems. Merged side branch: locationtrack.in, shadivenue.com, startupzila.com and a licensing platform. Full Stack Developer at CMTAI, Nov 2024 to Jan 2026, multi-tenant SaaS for 1K+ users at 99.9%. MERN Stack Developer at Tangential Ed. Power, Jan to Oct 2024. B.Sc. Computer Science, Meerut College, 2020 to 2023." />
 
-## // stack
+### `~/market` <sub><sup>live from the GitHub API, re-rendered by a workflow in this repo</sup></sub>
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=react,nextjs,redux,ts,js,nodejs,express,mongodb,tailwind,materialui,vite,html,css" alt="Application stack" />
-  <br /><br />
-  <img src="https://skillicons.dev/icons?i=docker,nginx,linux,aws,vercel,githubactions,jenkins,git,github,postman,vscode" alt="Infrastructure stack" />
+<img src="./assets/generated/market.svg" width="100%" alt="Live GitHub activity: contributions in the last year, 4-week momentum, current streak, best week, repositories, stars, followers, a 52-week contributions chart and language allocation." />
+
+### `~/stack`
+
+<p>
+  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,redux,tailwind,nodejs,express,mongodb,mysql,redis,kafka,docker,nginx,aws,githubactions,linux&perline=17" alt="TypeScript, JavaScript, React, Next.js, Redux, Tailwind, Node.js, Express, MongoDB, MySQL, Redis, Kafka, Docker, Nginx, AWS, GitHub Actions, Linux" />
 </p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/-Kafka-0B1220?style=flat-square&logo=apachekafka&logoColor=38BDF8" />
-  <img src="https://img.shields.io/badge/-WebSockets-0B1220?style=flat-square&logo=socketdotio&logoColor=38BDF8" />
-  <img src="https://img.shields.io/badge/-REST_APIs-0B1220?style=flat-square&logoColor=38BDF8" />
-  <img src="https://img.shields.io/badge/-System_Design-0B1220?style=flat-square" />
-  <img src="https://img.shields.io/badge/-CI%2FCD-0B1220?style=flat-square&logo=githubactions&logoColor=38BDF8" />
-</p>
-
----
-
-## // metrics
-
-<div align="center">
-  <img height="168" src="https://github-readme-stats.vercel.app/api?username=nikhilroyal04&show_icons=true&hide_border=true&count_private=true&include_all_commits=true&bg_color=0B1220&title_color=38BDF8&icon_color=38BDF8&text_color=CBD5E1&ring_color=38BDF8" alt="Stats" />
-  <img height="168" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nikhilroyal04&layout=compact&hide_border=true&bg_color=0B1220&title_color=38BDF8&text_color=CBD5E1" alt="Languages" />
-</div>
+```yaml
+# stack.lock — what's actually running in production
+frontend:  [React, Next.js, Redux, Tailwind]
+backend:   [Node.js, Express, Socket.io, REST, webhooks]
+data:      [MongoDB, MySQL, Redis, QuestDB, Kafka, Firebase]
+ops:       [Docker, Nginx, AWS, CI/CD, zero-downtime deploys]
+habits:    [RBAC everywhere, tenant-scoped queries, cache with invalidation, measure before optimising]
+```
 
 <br />
 
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=nikhilroyal04&hide_border=true&background=0B1220&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8&sideLabels=94A3B8&dates=64748B&sideNums=CBD5E1&currStreakNum=F8FAFC" alt="Streak" />
-</div>
-
-<br />
-
-<div align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=nikhilroyal04&bg_color=0B1220&color=38BDF8&line=38BDF8&point=F8FAFC&area=true&area_color=0EA5E9&hide_border=true&custom_title=Contribution%20activity" alt="Activity graph" />
-</div>
-
----
-
-## // now
-
-| Learning | Focus |
-| :---: | :---: |
-| Kubernetes · Terraform · Ansible | Event-driven services · AWS cloud-native delivery |
-
----
-
-<div align="center">
-  <sub>code · deploy · scale · repeat</sub>
-  <br /><br />
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0B1220,100:111827&height=60&section=footer&text=thanks%20for%20stopping%20by&fontSize=14&fontColor=64748B&fontAlignY=50" alt="Footer" />
-</div>
+<p align="center">
+  <sub><code>$ exit</code> &nbsp;·&nbsp; connection to nikhil@prod closed &nbsp;·&nbsp; every card above is hand-rendered SVG from <a href="./scripts"><code>/scripts</code></a>, no templates</sub>
+</p>
